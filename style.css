@@ -1,0 +1,1137 @@
+body{
+    margin: 10px;
+    background-color: #7a7a7a;
+    overflow-x: hidden;
+}
+
+
+.whole{
+    background-color: #e9e9e9;
+}
+/************************ HEADER *****************/
+
+
+.header{
+    background-color: white;
+}
+
+.header-div{
+    margin: 0px 20px;
+    display: flex;
+    height: 69px;
+}
+
+.header-ul{
+    display: flex;
+    list-style: none;
+}
+.header-ul .header-li{
+    padding: 10px;
+    font-size: 15px;
+    padding-bottom: 25px;
+}
+
+.header-ul .header-li:hover{
+    color: rgb(116, 0, 0);
+}
+.oteller-li{
+    display: flex;
+    position: relative;
+}
+
+.oteller-li span{
+    margin-right: 5px;
+}
+
+.header-menu{
+    margin-top: 10px;
+}
+
+/* DROP MENU*/
+
+.dropMenu{
+    position: absolute;
+    width: 900px;
+    top: 57px;
+    left: -150px;
+    
+}
+.header-li .dropMenu{
+    padding-left: 30px;
+    padding-top: 20px;
+}
+
+.header-ul li:hover .dropMenu{
+    display: block;
+}
+.links{
+    float: left;
+}
+.links ul{
+    padding-left: 0px;
+}
+.links li{
+    list-style: none;
+}
+.links li:hover{
+    color: rgb(175, 3, 3);
+}
+.links h5{
+    color: rgb(143, 5, 5);
+    margin-bottom: 17px;
+}
+
+.links ul li{
+    padding-bottom: 7px;
+}
+/* HEADER ICON- NUMBER- TEXT*/
+
+.icon{
+    float: right;
+    width: 250px;
+    display: flex;
+    margin-left: 90px;
+    padding-top: 10px;
+    background:linear-gradient(to bottom, #e9e9e9, #fff);;
+}
+.icon .number{
+    color: rgb(141, 2, 2);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/****************************** OWL CAROUSEL ******************/
+.first-slide{
+    position: relative;
+}
+
+.first-slide .owl-nav{
+    position: absolute;
+    font-size: 60px;
+    top: 160px;
+    font-weight: 200;
+}
+.first-slide .owl-nav .owl-prev{
+    margin-left: 10px;
+}
+
+.first-slide .owl-nav .owl-next{
+    margin-left: 1310px;
+}
+
+.first-slide .owl-dots{
+    display: none;
+}
+/* SEARCH */
+
+.search{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.75);
+    height: 70px;
+    margin: 0px 20px;
+    top: 66%;
+    left: 38%;
+    transform: translate(-38%,-25%);
+    z-index: 1;
+    width: 80rem;
+}
+.search-div{
+    display: flex;
+    padding: 20px ;
+}
+.first-input input{
+    width: 440px;
+}
+.search .ui-datepicker-inline{
+    z-index: 2;
+}
+.second-input{
+    cursor: pointer;
+    margin-left: 20px;
+}
+.second-input .date{
+    width: 170px;
+    height: 30px;
+    background-color: white ;
+}
+
+.second-input .dateSpan{
+   padding: 3px 10px;
+}
+.second-input svg{
+    float: right;
+    margin-top: 2px;
+    margin-right: 0px;
+}
+
+.third-input{
+    cursor: pointer;
+    margin-left: 20px;
+}
+.third-input .date{
+    width: 170px;
+    height: 30px;
+    
+    background-color: white ;
+}
+
+.third-input .dateSpan{
+    padding: 3px 10px;
+}
+.third-input svg{
+    float: right;
+    margin-top: 2px;
+    margin-right: 0px;
+}
+
+.second-input svg,
+.third-input svg{
+    top: 20px;
+}
+
+.forth-input{
+    margin-left: 20px;
+}
+.forth-input input{
+    width: 170px;
+    
+}
+
+.fifth-input{
+    width: 180px;
+    height: 33px;
+    margin-left: 40px;
+    background-color: red;
+    border-radius: 5px;
+}
+
+.fifth-input:hover{
+    background-color: rgb(114, 0, 0);
+}
+
+.fifth-input div{
+    padding: 3px 55px;
+    color: white;
+}
+
+.fifth-input div svg{
+    margin-right: 5px;
+}
+/* SAMSUN OTELLERI */
+
+.samsun{
+    margin: 0px 30px;
+    margin-bottom: 20px;
+    margin-top: 16px;
+}
+
+.samsuntopic{
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.samsuntopic:after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    height: 3px;
+    width: 100%;
+    background-color: black;
+}
+
+.SHotelleri{
+    border: 2px solid black;
+    margin-top: 40px;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.samsunHotel{
+    display: flex;
+    border-bottom: 1px solid black;
+}
+
+.hotelImg img{
+    height: 200px;
+    margin-top: 3px;
+}
+.SInfo{
+    margin-left: 20px;
+}
+
+.num{
+    position: relative;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.num:after{
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: -5px;
+    height: 2px;
+    width: 101%;
+    background-color: black;
+}
+
+.HotelInfo{
+    font-weight: 500;
+}
+
+.Info{
+    margin-top: 15px;
+}
+/* SECOND HOTEL OF SAMSUN */
+
+.daric{
+    margin: 10px 0px ;
+    display: flex;
+}
+.daricimg img{
+    height: 220px;
+    width: 300px;
+}
+
+.istanbulImg img{
+    width:300px;
+    height: 200px;
+}
+
+/* MIDDLE PAGE */
+.middle{
+
+    margin-bottom: 30px;
+ 
+}
+.middle .middlePage{
+    z-index: 0;
+}
+
+.middle .middlePage .item img{
+    height: 70px;
+    width: 70px;
+
+}
+
+.middle .middlePage .item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+    margin-right: 3px;
+}
+
+.middle .middlePage .item p{
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.middle .middlePage .itemm{
+    height: 98.5;
+}
+
+/************HELP******************/
+
+.help div{
+    width: 60px;
+    height: 60px;
+    background-color: rgb(1, 1, 71);
+    border-radius: 100px;
+    padding: 10px;
+    margin-left: 1300px;
+    position: fixed;
+    z-index: 12;
+    top: 85%;
+    right: 14px;
+    cursor: pointer;
+}
+
+.help img{
+    height: 40px;
+}
+
+
+/***************MAIN PAGE****************/
+.mainPage{
+    height: 540px; 
+}
+
+.mainPage .row{
+    margin-top: 20px;
+}
+.mainPage .title{
+    font-size: 25px;
+    margin-left: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.mainPage .M-first{
+    margin-left: 50px;
+    width: 850px;
+    position: relative;
+    z-index: 0;
+}
+
+.mainPage .M-first .owl-nav{
+    position: absolute;
+    top: 160px;
+    font-weight: 200;
+    font-size: 60px;
+}
+
+.mainPage .M-first .owl-nav .owl-prev{
+    margin-left: 20px;
+}
+
+.mainPage .M-first .owl-nav .owl-next{
+    margin-left: 758px;
+
+}
+
+.mainPage .M-first .owl-dots{
+    display: none;
+}
+
+
+
+
+.mainPage .main-carousel{
+    background-color: white;
+}
+.mainPage .main-carousel .item{
+    margin-left: 13px;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    
+}
+.mainPage .row .main-carousel .item img{
+    height: 425px;
+    width: 800px;
+}
+.mainPage .row .foto{
+    display: table-cell;
+    
+}
+
+.mainPage .row .metin{
+   height: 130px;
+    
+}
+
+.mainPage .row .items{
+    display: flex;
+    margin-bottom: 12px;
+}
+
+.mainPage .row .foto{
+    display: flex;
+    margin-top: 10px;
+}
+.mainPage .row .foto img{
+    margin-left: 10px;
+}
+
+.mainPage .row .items .metin2{
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.mainPage .row .items .metin2 span{
+    font-size: 18px;
+    font-weight: bold;
+}
+.mainPage .row .items .metin2 .yek{
+    font-size: 15px;
+    color: gray;
+    margin-top: 10px;
+}
+
+.mainPage .row .items .metin2 .do{
+    color: rgb(63, 63, 255);
+    cursor: pointer;
+}
+
+.mainPage .row .items .ozel img{
+    width: 160px;
+}
+
+/*********/
+
+.mainPage .items{
+    height: 140px;
+    background-color: white;
+}
+
+.mainPage .items img{
+    height: 120px;
+}
+
+
+/*************** POPULAR ****************/
+
+.popular{
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+.popular .text{
+    font-size: 25px;
+    margin-left: 17px;
+    font-weight: 500;
+}
+
+.popular .list{
+    display: flex;
+    margin-top: 30px;
+    margin-right: 20px;
+    margin-left: 28px;
+}
+
+.popular .list .item {
+    width: 335px;
+    background-color: white;
+    margin-right: 20px;
+    padding: 4px;
+}
+
+.popular .list .item2 span{
+    color: rgb(146, 2, 2);
+    font-weight: 600;
+}
+
+.popular .list .item2 p{
+    margin-top: 7px;
+}
+
+.popular .list .item2{
+    margin-top: 10px;
+    padding-left: 10px;
+}
+/*************POPULAR OTELLER**************/
+
+.content {
+    display: none;
+  }
+  
+.content.active {
+    display: block;
+}
+
+.popularOteller .text{
+    font-size: 25px;
+    margin-left: 17px;
+    font-weight: 500;
+}
+
+.button-container{
+    margin-top: 10px;
+    display: flex;
+    color: rgb(99, 99, 99);
+}
+
+.button-container .toggle-button{
+    padding: 10px;
+}
+
+/*
+.button-container .toggle-button:hover{
+    background-color: white;
+    padding: 10px;
+    color:rgb(158, 1, 1);
+}
+*/
+.popularOteller .buttons{
+    margin-left: 20px;
+}
+
+.popularOteller .content-container{
+    width: 1330px;
+    height: 450px;
+    background-color: white;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.popularOteller .content-container .item{
+    margin-right: 14px;
+
+}
+
+.popularOteller .content-container .item1{
+    border: 1px solid #eee;
+    box-shadow:  1px 2px 0 rgba(0, 0, 0, 0.1);
+    padding: 3px;
+    height: 390px;
+}
+
+.popularOteller .slide .content img{
+    height: 200px;
+}
+
+.popularOteller .slide .content span{
+    display: block;
+}
+
+.popularOteller .slide .content .icon1{
+    display: flex;
+    font-size: 13px;
+    margin-top: 9px;
+}
+.popularOteller .slide .content .icon1 img{
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+}
+.popularOteller .slide .content .baby{
+    color: rgb(7, 223, 0);
+}
+
+.popularOteller .slide .content .name{
+    font-weight: 600;
+}
+
+.popularOteller .slide .content .location{
+    font-size: 14px;
+    color: #4d4d4d;
+    margin-top: 2px;
+    margin-bottom: 5px;
+}
+
+.popularOteller .slide .content .footer{
+    display: flex;
+    margin-top:9px;
+}
+.popularOteller .slide .content .price strong{
+    font-size: 19px;
+    color: rgb(190, 1, 1);
+}
+
+.popularOteller .slide .content .price span{
+    color: #4d4d4d;
+}
+.popularOteller .slide .content .incele span{
+    background-color: rgb(214, 3, 3);
+    margin-left: 43px;
+    margin-top: 25px;
+    padding: 4px;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+}
+
+.popularOteller .slide .content .owl-dots{
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+
+.popularOteller .slide .content .owl-dots .owl-dot {
+    width: 10px;
+    height: 10px;
+    margin: 4px;
+    cursor: pointer;
+}
+
+
+.popularOteller .slide .content .owl-dots .owl-dot span {
+    width: 10px;
+    height: 10px;
+    display: block;
+    border-radius: 100%;
+    background-color: #818181; 
+}
+
+
+.popularOteller .slide .content .owl-dots .owl-dot.active span{
+    background-color: #bc2d19; 
+}
+/******************DESCRIPTION*************************/
+
+.description{
+    background-color: white;
+    margin-top: 30px;
+    height: 172px;
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,0.1);
+}
+
+.description .row{
+    height: 172px;
+}
+
+.description .row img{
+    height: 25px;
+}
+
+.description .row .ortak{
+    padding: 20px 10px;
+    margin: 0px 25px;
+    
+    padding-right: 20px;
+    height: 172px;
+}
+
+.description .row .ortak span{
+    margin-left: 5px;
+    font-size: 20px;
+}
+.description .row .one span{
+    color: rgb(255, 0, 0);
+}
+
+.description .two span{
+    color: #037700;
+}
+
+.description .three span{
+    color: #090395;
+}
+.description .row .ortak p{
+    margin-top: 15px;
+    font-size: 12px;
+}
+.description .row .three{
+    border-right: none;
+}
+.description .row .col-md-4{
+    border-right: 1px solid rgb(206, 206, 206);
+}
+/*****************POPULAR BOLGELER *******************/
+
+.popular-Bolgeler{
+    margin-top: 25px;
+    height: 567px;
+}
+
+.popular-Bolgeler .title{
+    font-weight: 500;
+    font-size: 25px;
+    margin-left: 17px;
+}
+
+.popular-Bolgeler .row{
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 20px;
+}
+
+.popular-Bolgeler .first img{
+    width: 650px;
+    height: 391px;
+    
+}
+
+.popular-Bolgeler .first-col {
+    position: relative;
+    cursor: pointer;
+}
+
+.popular-Bolgeler .first .info {
+    position: absolute;
+    left: 11px;
+    right: 4px;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.85) 100% );
+    flex-direction: flex-end;
+    color:white;
+}
+
+.popular-Bolgeler .first .info .title1{
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.popular-Bolgeler .first .info .texts{
+    margin-top: 270px;
+    margin-left: 20px;
+}
+
+.popular-Bolgeler .first .info .desc{
+    font-size: 15px;
+}
+
+/*****************************************/
+.popular-Bolgeler .second img{
+    height: 190px;
+    width: 300px;
+}
+
+.popular-Bolgeler .second .bottom-img{
+    margin-top: 12px;
+}
+
+/*********************/
+.popular-Bolgeler .second-col {
+    position: relative;
+    
+}
+
+.popular-Bolgeler .second-col .first-img{
+    cursor: pointer;
+}
+
+.popular-Bolgeler .second .info {
+    position: absolute;
+    left: 11px;
+    right: 4px;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.85) 100% );
+    flex-direction: flex-end;
+    color:white;
+    width: 300px;
+    height: 190px;
+}
+
+.popular-Bolgeler .second .info .title1{
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.popular-Bolgeler .second .info .texts{
+    margin-top: 80px;
+    margin-left: 5px;
+}
+
+.popular-Bolgeler .second .info .desc{
+    font-size: 12px;
+}
+
+.popular-Bolgeler .second .bottom-img {
+    position: relative;
+    cursor: pointer;
+}
+/**********************************************/
+
+.popular-Bolgeler .second .bottom-img .information{
+    position: absolute;
+    z-index: 11;
+    left: 0px;
+    right: 0px;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.90) 100% );
+    flex-direction: flex-end;
+    color:white;
+    width: 300px;
+    height: 190px;
+
+}
+.popular-Bolgeler .second .bottom-img .information .title2{
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.popular-Bolgeler .second .bottom-img .information .texts2{
+    margin-top: 80px;
+    margin-left: 5px;
+}
+
+.popular-Bolgeler .second .bottom-img .information .desc2{
+    font-size: 12px;
+}
+
+/********************************/
+
+.popular-Bolgeler .third-col{
+    position: relative;
+}
+
+.popular-Bolgeler .third-col .third-img{
+    cursor: pointer;
+}
+
+.popular-Bolgeler .second .info3{
+    position: absolute;
+    left: 11px;
+    right: 4px;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.85) 100% );
+    flex-direction: flex-end;
+    color:white;
+    width: 300px;
+    height: 190px;
+}
+
+
+.popular-Bolgeler .second .info3 .title3{
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.popular-Bolgeler .second .info3 .texts3{
+    margin-top: 60px;
+    margin-left: 5px;
+}
+
+.popular-Bolgeler .second .info3 .desc3{
+    font-size: 12px;
+}
+
+/*******************************/
+
+
+.popular-Bolgeler .second .bottom-img .info4{
+    position: absolute;
+    z-index: 11;
+    left: 0px;
+    right: 0px;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.90) 100% );
+    flex-direction: flex-end;
+    color:white;
+    width: 300px;
+    height: 190px;
+
+}
+.popular-Bolgeler .second .bottom-img .info4 .title4{
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.popular-Bolgeler .second .bottom-img .info4 .texts4{
+    margin-top: 80px;
+    margin-left: 5px;
+}
+
+.popular-Bolgeler .second .bottom-img .info4 .desc4{
+    font-size: 12px;
+}
+
+.popular-Bolgeler hr{
+    margin-left: 25px;
+    margin-right: 40px;
+    margin-top: 25px;
+}
+
+.popular-Bolgeler .bottom-text{
+    text-align: center;
+    font-size: 15px;
+    margin-left: 45px;
+    margin-right: 66px;
+    color: rgb(58, 58, 58);
+}
+
+
+/******************FOOTER******************/
+
+.Footer{
+    background-color: white;
+    padding-top: 60px;
+}
+
+.Footer .row{
+    position: relative;
+}
+
+.Footer .phone-col{
+    margin-left: 30px;
+}
+
+.Footer .phone{
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    margin-right: 10px;
+}
+.Footer .Footer-first span{
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.Footer .Footer-first span:hover{
+    text-decoration: underline;
+
+}
+
+
+.Footer .row .first{
+    display: inline-block;
+}
+
+
+.Footer .first .btn{
+    background: #d61900;
+    color: #fff;
+    line-height: 34px;
+    height: 30px;
+    padding: 0 10px;
+    font-size: 1rem;
+    position: relative;
+    margin-left: 10px;
+    border-radius: 2px;
+}
+
+
+
+.Footer .first .btn:before{
+    width: 0;
+    border-style: solid;
+    border-width: 5.5px 5px 5.5px 0;
+    border-color: transparent #bc2c19 transparent transparent;
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 50%;
+    margin-top: -7px;
+    height: 0;
+}
+
+.Footer-first{
+    display: inline-block;
+
+}
+
+.Footer-second{
+    display: inline-block;
+}
+
+.Footer .Footer-second .email-input{
+    display: inline-block;
+    width: 300px;
+    height: 35px;
+}
+
+
+.Footer .Footer-second .kayit-ol{
+    display: inline-block;
+    margin-left: 20px;
+    background-color: #bc2c19;
+    padding:  5px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+
+}
+
+.Footer .Footer-second .onaylamak{
+    margin-top: 10px;
+}
+.Footer .Footer-second .text-check{
+    font-size: 13px;
+    color: gray;
+}
+
+.Footer .Footer-second .gizlilik{
+    font-size: 13px;
+    color: gray;
+}
+
+
+.Footer-third{
+    display: inline-block;
+    margin-left: 40px;
+}
+
+.Footer-third ul{
+    display: inline-block;
+}
+
+.Footer-third ul{
+    padding-left: 5px;
+}
+
+.Footer-third ul li{
+    display: block;
+    display: inline-block;
+    margin: 1px;
+    padding: 4px 6px;
+    background-color: rgb(78, 78, 78);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/*****SECOND FOOTER******/
+.Footer .Second-footer{
+    margin-top: 30px;
+}
+
+.Second-footer .SF1{
+    display: inline-block;
+}
+.Second-footer .SF1 .uller{
+    display: inline-block;
+    float: left;
+}
+
+.Second-footer .SF1 img{
+    width: 8px;
+    height: 8px;
+}
+
+.Second-footer .SF1 ul li{
+    display: block;
+}
+
+.Second-footer .SF1 ul li span{
+    font-size: 15px;
+    cursor: pointer;
+    color: rgb(97, 97, 97);
+}
+
+.Second-footer .SF1 ul li span:hover{
+    text-decoration: underline;
+}
+
+.Second-footer .last p{
+    font-size: 15px;
+    color: rgb(97, 97, 97);
+}
+
+/*********************/
+
+.Footer{
+    height: 550px;
+}
+.Footer .last-footer{
+    margin-left: 15px;
+    font-size: 14px;
+    color: rgb(97, 97, 97);
+    height: 150px;
+}
+
+.Footer .last-footer .hakkimizda p{
+    display: inline-block;
+    margin-right: 5px;
+    margin-left: 5px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.Footer .last-footer .second-img img{
+    height: 120px;
+    width: 100px;
+    margin-left: 250px;
+}
+
+.Footer .last-footer .last-foot{
+    display: flex;
+}
+
+.Footer .last-footer .First-img{
+    width: 50px;
+    margin-right: 20px;
+}
